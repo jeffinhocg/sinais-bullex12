@@ -1,0 +1,7 @@
+body { background: #111; color: #fff; font-family: Arial, sans-serif; text-align: center; padding: 20px; }
+h1 { font-size: 26px; margin-bottom: 10px; }
+.sinal { margin-top: 40px; font-size: 44px; font-weight: bold; padding: 20px; border-radius: 12px; display: inline-block; min-width: 200px; }
+.call { background-color: #00e676; color: black; }
+.put { background-color: #ff1744; color: white; }
+.neutro { background-color: #616161; color: white; }
+.debug { margin-top: 30px; font-size: 13px; color: #ccc; white-space: pre-line; }
